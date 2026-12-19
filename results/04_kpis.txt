@@ -1,0 +1,25 @@
+ all_loans | bad_loans | bad_loan_rate_pct 
+-----------+-----------+-------------------
+       682 |        76 |              11.1
+(1 row)
+
+ total_loan_amount | bad_loan_amount | money_at_risk_pct 
+-------------------+-----------------+-------------------
+      103261740.00 |     15580152.00 |              15.1
+(1 row)
+
+ all_accounts | accounts_with_card | card_penetration_pct 
+--------------+--------------------+----------------------
+         4500 |                892 |                 19.8
+(1 row)
+
+ all_accounts | account_only | single_product_pct 
+--------------+--------------+--------------------
+         4500 |         3096 |               68.8
+(1 row)
+
+ active_accounts_1998 | avg_balance_per_account_czk 
+----------------------+-----------------------------
+                 4492 |                       38964
+(1 row)
+

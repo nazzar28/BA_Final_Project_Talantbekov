@@ -1,0 +1,62 @@
+ table_name | row_count 
+------------+-----------
+ account    |      4500
+ client     |      5369
+ disp       |      5369
+ order      |      6471
+ trans      |   1056320
+ loan       |       682
+ card       |       892
+ district   |        77
+(8 rows)
+
+ total_rows | missing_operation | missing_k_symbol | missing_bank | missing_partner_account | missing_amount | missing_balance | missing_date 
+------------+-------------------+------------------+--------------+-------------------------+----------------+-----------------+--------------
+    1056320 |            183114 |           535314 |       782812 |                  760931 |              0 |               0 |            0
+(1 row)
+
+    table_name    | rows_with_missing 
+------------------+-------------------
+ account          |                 0
+ loan             |                 0
+ client           |                 0
+ order (k_symbol) |              1379
+(4 rows)
+
+ district_id | district_name | unemployment_1995 | crimes_1995 
+-------------+---------------+-------------------+-------------
+ 69          | Jesenik       | ?                 | ?
+(1 row)
+
+           key_checked            | duplicates 
+----------------------------------+------------
+ account_id                       |          0
+ client_id                        |          0
+ disp_id                          |          0
+ trans_id                         |          0
+ loan_id                          |          0
+ card_id                          |          0
+ loan per account (max 1 allowed) |          0
+(7 rows)
+
+ duplicated_transaction_rows 
+-----------------------------
+                           1
+(1 row)
+
+        link         | orphans 
+---------------------+---------
+ trans -> account    |       0
+ loan -> account     |       0
+ disp -> client      |       0
+ card -> disp        |       0
+ account -> district |       0
+(5 rows)
+
+  type  |  rows  
+--------+--------
+ VYDAJ  | 634571
+ PRIJEM | 405083
+ VYBER  |  16666
+(3 rows)
+
